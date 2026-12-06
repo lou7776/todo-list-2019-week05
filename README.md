@@ -2,7 +2,7 @@
 
 A simple to-do list app built with HTML, CSS, and JavaScript. Add tasks, check them off, and delete them one at a time or all at once.
 
-**Live Demo**: 
+**Live Demo**: https://lou7776.github.io/todo-list-2019-week05/
 
 <img width="1093" height="498" alt="Screenshot 2026-11-12 at 10 39 28 PM" src="https://github.com/user-attachments/assets/e310a985-bbf4-4085-a78b-316fb8681e3b" />
 
